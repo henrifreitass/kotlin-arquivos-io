@@ -1,14 +1,5 @@
 # 💾 Leitura e Escrita de Arquivos (I/O) em Kotlin
 
-## 🧠 Conceitos Abordados
-
-* **Persistência de Dados e Classe `File`:** Diferença entre memória volátil (RAM) e armazenamento em disco, uso de `java.io.File`, caminhos relativos/absolutos e verificação com `.exists()`.
-* **Escrita de Arquivos:** Sobrescrita com `.writeText()` e acréscimo contínuo sem perda de dados com `.appendText()`.
-* **Leitura de Arquivos:** Leitura integral com `.readText()`, leitura por linhas com `.readLines()` e leitura em fluxo linha a linha com `.forEachLine {}`.
-* **Processamento de Dados e Controle de Fluxo:** Parsing com `.split()`, conversão de tipos, integração com arrays/matrizes, ordenação e controle de laços com `continue` e `break` (incluindo sinalizadores para laços aninhados).
-
----
-
 ## 📂 Estrutura do Repositório
 
 Os exercícios estão organizados por nível de dificuldade:
